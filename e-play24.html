@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-play24 — Demo</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Arial,Helvetica,sans-serif;background:#090909;color:#fff}
+    .demo-banner{position:fixed;top:0;left:0;right:0;z-index:1000;background:#e00000;color:#fff;text-align:center;padding:8px;font-size:12px;font-weight:bold;letter-spacing:.4px}
+    header{margin-top:34px;height:70px;background:#111;border-bottom:2px solid #e00000;display:flex;align-items:center;justify-content:space-between;padding:0 6%;position:sticky;top:34px;z-index:500}
+    .logo{font-size:28px;font-weight:900;letter-spacing:-1px}.logo span{color:#e00000}
+    .balance{background:#1a1a1a;border:1px solid #333;border-radius:8px;padding:9px 16px;text-align:right}.balance small{color:#aaa;display:block;font-size:11px}.balance strong{color:#ff2929;font-size:19px}
+    .hero{min-height:420px;padding:80px 7%;display:flex;align-items:center;background:radial-gradient(circle at 80% 30%,#4b0000 0,transparent 35%),linear-gradient(120deg,#0a0a0a,#170000)}
+    .hero-content{max-width:650px}.hero h1{font-size:clamp(42px,7vw,78px);line-height:.95;text-transform:uppercase;margin-bottom:20px}.hero h1 span{color:#e00000}
+    .hero p{color:#bbb;font-size:18px;line-height:1.6;margin-bottom:28px}.fake-button{display:inline-block;background:#d90000;color:white;padding:15px 28px;border-radius:6px;font-weight:bold;box-shadow:0 8px 30px rgba(220,0,0,.25)}
+    section{padding:70px 7%}.section-title{font-size:30px;margin-bottom:30px}.section-title span{color:#e00000}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.card{background:#131313;border:1px solid #292929;border-radius:10px;padding:24px;transition:.2s}.card:hover{border-color:#e00000;transform:translateY(-3px)}
+    .sport{color:#e00000;font-size:12px;text-transform:uppercase;font-weight:bold;margin-bottom:14px}.match{font-size:17px;font-weight:bold;margin-bottom:18px}
+    .odds{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.odd{background:#202020;border-radius:5px;padding:10px 5px;text-align:center;color:#ff3b3b;font-weight:bold}
+    .account{background:#101010;border-top:1px solid #292929;border-bottom:1px solid #292929}.account-box{max-width:700px;background:#171717;border-radius:12px;padding:35px;border:1px solid #292929}
+    .account-balance{font-size:48px;font-weight:900;color:#e00000;margin:12px 0 25px}.transactions{border-top:1px solid #333;padding-top:20px}
+    .transaction{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #242424}.positive{color:#20c878}
+    footer{text-align:center;padding:50px 20px;background:#050505;color:#777;font-size:13px}.watermark{margin-top:10px;color:#e00000;font-weight:bold}
+    @media(max-width:600px){header{padding:0 20px}.logo{font-size:22px}.balance{padding:7px 10px}.hero{padding:70px 25px}section{padding:55px 25px}.account-balance{font-size:38px}}
+  </style>
+</head>
+<body>
+  
+
+  <header>
+    <div class="logo">e-play<span>24</span></div>
+    <div class="balance"><small>Saldo</small><strong>€ 1.327,00</strong></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Vivi il<br><span>gioco.</span></h1>
+        <p>Tutto lo sport che ami in un'unica esperienza. Questa pagina è una simulazione grafica realizzata esclusivamente per divertimento.</p>
+        <div class="fake-button">IL TUO SALDO: € 1.327,00</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Eventi <span>in evidenza</span></h2>
+      <div class="cards">
+        <div class="card"><div class="sport">Calcio · Serie A</div><div class="match">Napoli<br>Milan</div><div class="odds"><div class="odd">1<br>2.10</div><div class="odd">X<br>3.30</div><div class="odd">2<br>3.20</div></div></div>
+        <div class="card"><div class="sport">Calcio · Champions</div><div class="match">Real Madrid<br>Inter</div><div class="odds"><div class="odd">1<br>1.85</div><div class="odd">X<br>3.60</div><div class="odd">2<br>4.10</div></div></div>
+        <div class="card"><div class="sport">Basket</div><div class="match">Team Alpha<br>Team Beta</div><div class="odds"><div class="odd">1<br>1.70</div><div class="odd">X<br>—</div><div class="odd">2<br>2.05</div></div></div>
+      </div>
+    </section>
+
+    <section class="account">
+      <h2 class="section-title">Il tuo <span>conto</span></h2>
+      <div class="account-box">
+        <div>Saldo disponibile</div>
+        <div class="account-balance">€ 1.327,00</div>
+        <div class="transactions">
+          <div class="transaction"><span>Saldo iniziale</span><strong class="positive">+ € 1.000,00</strong></div>
+          <div class="transaction"><span>Bonus demo</span><strong class="positive">+ € 327,00</strong></div>
+          <div class="transaction"><span>Stato conto</span><strong>ATTIVO</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Scopri <span>e-play24</span></h2>
+      <div class="cards">
+        <div class="card"><div class="sport">01</div><h3>Live</h3><p style="color:#999;margin-top:10px">Sezione dimostrativa per dare alla pagina l'aspetto di una piattaforma moderna.</p></div>
+        <div class="card"><div class="sport">02</div><h3>Quote</h3><p style="color:#999;margin-top:10px">Quote e contenuti mostrati nella piattaforma.</p></div>
+        <div class="card"><div class="sport">03</div><h3>Conto</h3><p style="color:#999;margin-top:10px">Gestione del conto e delle attività.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>e-play24</div>
+    <div class="watermark">Pagina realizzata per intrattenimento. e-play24 è una simulazione grafica e non offre servizi di gioco o scommesse reali.</div>
+    <br>Pagina grafica realizzata esclusivamente per intrattenimento.
+  </footer>
+</body>
+</html>
